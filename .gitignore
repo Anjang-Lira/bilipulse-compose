@@ -1,0 +1,22 @@
+# Gradle / build outputs
+.gradle/
+build/
+app/build/
+composeApp/build/
+local.properties
+
+# Keystores and signature sidecars (never commit)
+*.jks
+*.keystore
+*.idsig
+
+# Packaged outputs
+*.apk
+*.aab
+
+# JVM crash logs
+hs_err_pid*.log
+
+# OS
+.DS_Store
+Thumbs.db

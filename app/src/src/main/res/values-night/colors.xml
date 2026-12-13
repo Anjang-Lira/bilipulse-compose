@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色下启动窗口背景，避免开屏闪白 -->
+    <color name="app_backdrop">#131314</color>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BiliPulse CMP</string>
+
+    <string name="w_stats_name">数据速览</string>
+    <string name="w_stats_desc">粉丝、播放、获赞一屏看完，点开进总数据</string>
+    <string name="w_latest_name">最新稿件</string>
+    <string name="w_latest_desc">最新一期视频的封面、标题和播放量</string>
+    <string name="w_fs_name">兽频道今天</string>
+    <string name="w_fs_desc">今天发了几条、多少浏览和获赞</string>
+    <string name="w_assistant_name">猜你想看</string>
+    <string name="w_assistant_desc">一键唤起数字助理浮层</string>
+    <string name="w_shortcut_name">快捷启动</string>
+    <string name="w_shortcut_desc">助理、总览、视频、兽频道，四个入口一排</string>
+    <string name="w_tiles_name">四宫格快捷</string>
+    <string name="w_tiles_desc">四色圆形入口，适合放桌面一角</string>
+    <string name="w_hot_name">热门稿件</string>
+    <string name="w_hot_desc">播放最高的三条稿件，点开直达视频</string>
+
+    <string name="tile_refresh_label">BiliPulse 刷新</string>
+    <string name="tile_stats_label">数据速览</string>
+    <string name="tile_fs_label">兽频道今天</string>
+    <string name="tile_latest_label">最新稿件</string>
+    <string name="tile_assist_label">BiliPulse 助理</string>
+</resources>
